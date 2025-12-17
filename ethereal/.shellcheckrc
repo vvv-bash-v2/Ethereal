@@ -1,0 +1,12 @@
+# ShellCheck configuration for Ethereal project
+
+# Disable specific warnings that are acceptable in this codebase
+disable=SC2034  # Unused variables (acceptable in config files)
+disable=SC1090  # Can't follow non-constant source
+disable=SC1091  # Not following sourced files
+
+# Enable all optional checks
+enable=all
+
+# Set shell dialect
+shell=bash

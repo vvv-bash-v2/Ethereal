@@ -1,0 +1,15 @@
+# Ethereal V2 - Fedora Package Requirements
+# Compatible with Fedora 38, 39, 40+
+
+# Note: Fedora uses DNF (same as RHEL 8+)
+# Most packages are similar to RHEL but may have different names
+
+# See rhel.txt for full package list
+# Fedora-specific differences noted below
+
+# Fedora includes more recent versions and some additional packages
+# that may not be in RHEL
+
+# Additional Fedora-specific packages:
+# - btop (available in Fedora repos)
+# - stress-ng (available in Fedora repos)

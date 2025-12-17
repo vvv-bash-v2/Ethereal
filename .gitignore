@@ -1,0 +1,187 @@
+# Ethereal - Git Ignore File
+
+# ═══════════════════════════════════════════════════════════════════════════
+# Operating System Files
+# ═══════════════════════════════════════════════════════════════════════════
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ═══════════════════════════════════════════════════════════════════════════
+# Editor and IDE Files
+# ═══════════════════════════════════════════════════════════════════════════
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*~
+.*.sw?
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ═══════════════════════════════════════════════════════════════════════════
+# Backup and Temporary Files
+# ═══════════════════════════════════════════════════════════════════════════
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+*.save
+*~
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+tmp/
+
+# Log files
+*.log
+logs/
+*.log.*
+
+# ═══════════════════════════════════════════════════════════════════════════
+# Ethereal-Specific Files
+# ═══════════════════════════════════════════════════════════════════════════
+
+# Development and testing
+test/
+*.test
+dev/
+sandbox/
+
+# Generated reports
+reports/*.pdf
+reports/*.html
+reports/*.txt
+
+# Backup configurations
+*.ethereal.bak
+config/*.bak
+
+# Local configuration overrides
+config/local.conf
+ethereal.local.conf
+
+# Database dumps
+*.sql
+*.dump
+
+# Compressed archives
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
+
+# ═══════════════════════════════════════════════════════════════════════════
+# Build and Distribution
+# ═══════════════════════════════════════════════════════════════════════════
+
+# Distribution packages
+dist/
+build/
+*.deb
+*.rpm
+*.pkg.tar.xz
+
+# ═══════════════════════════════════════════════════════════════════════════
+# Security and Credentials
+# ═══════════════════════════════════════════════════════════════════════════
+
+# Private keys and certificates
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+
+# Credential files
+credentials.txt
+secrets.txt
+.env
+.env.local
+
+# SSH keys
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# ═══════════════════════════════════════════════════════════════════════════
+# Docker
+# ═══════════════════════════════════════════════════════════════════════════
+
+# Docker volumes
+.docker/
+
+# ═══════════════════════════════════════════════════════════════════════════
+# Python (if used for extensions)
+# ═══════════════════════════════════════════════════════════════════════════
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+
+# ═══════════════════════════════════════════════════════════════════════════
+# Node.js (if used for web interface)
+# ═══════════════════════════════════════════════════════════════════════════
+
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# ═══════════════════════════════════════════════════════════════════════════
+# Custom Exclusions
+# ═══════════════════════════════════════════════════════════════════════════
+
+# User-specific customizations
+custom/
+local/
+
+# Large files
+*.iso
+*.img
+*.vmdk

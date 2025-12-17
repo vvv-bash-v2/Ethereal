@@ -1,0 +1,12 @@
+# Ethereal V2 - Ubuntu Package Requirements
+# Compatible with Ubuntu 20.04 LTS, 22.04 LTS, 24.04 LTS
+
+# Same as Debian (Ubuntu is Debian-based)
+# See debian.txt for full package list
+
+# Ubuntu-specific notes:
+# - Most packages are identical to Debian
+# - Some packages may have different versions
+# - snap packages are available but not used here
+
+# Include all packages from debian.txt

@@ -1,0 +1,204 @@
+# Ethereal v2.5 - System Requirements
+# Essential packages for core functionality
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ CORE SYSTEM UTILITIES                                                       │
+# └─────────────────────────────────────────────────────────────────────────────┘
+bash
+sudo
+curl
+wget
+git
+lsb-release
+coreutils
+findutils
+grep
+sed
+gawk
+procps
+util-linux
+less
+lsof
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ NETWORK UTILITIES                                                           │
+# └─────────────────────────────────────────────────────────────────────────────┘
+net-tools
+iproute2
+iputils-ping
+dnsutils
+traceroute
+mtr
+nmap
+tcpdump
+iftop
+speedtest-cli
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ USER MANAGEMENT                                                             │
+# └─────────────────────────────────────────────────────────────────────────────┘
+adduser
+passwd
+sudo
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ MONITORING TOOLS                                                            │
+# └─────────────────────────────────────────────────────────────────────────────┘
+htop
+btop
+glances
+nmon
+iotop
+sysstat
+lm-sensors
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ STORAGE AND FILESYSTEM                                                      │
+# └─────────────────────────────────────────────────────────────────────────────┘
+smartmontools
+lvm2
+mdadm
+parted
+gdisk
+e2fsprogs
+xfsprogs
+btrfs-progs
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ SECURITY TOOLS                                                              │
+# └─────────────────────────────────────────────────────────────────────────────┘
+ufw
+fail2ban
+iptables
+openssl
+ca-certificates
+gnupg
+apparmor
+apparmor-utils
+auditd
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ BACKUP AND COMPRESSION                                                      │
+# └─────────────────────────────────────────────────────────────────────────────┘
+tar
+gzip
+bzip2
+xz-utils
+zip
+unzip
+rsync
+duplicity
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ DOCKER AND CONTAINERS                                                       │
+# └─────────────────────────────────────────────────────────────────────────────┘
+# Note: Docker CE is installed via official Docker repository
+# These are helper packages
+apt-transport-https
+ca-certificates
+gnupg
+lsb-release
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ DATABASE CLIENTS                                                            │
+# └─────────────────────────────────────────────────────────────────────────────┘
+# MySQL/MariaDB
+mariadb-client
+# PostgreSQL
+postgresql-client
+# MongoDB (client tools)
+# Note: MongoDB requires separate repository
+# Redis
+redis-tools
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ DOMAIN AND NETWORK SHARES                                                   │
+# └─────────────────────────────────────────────────────────────────────────────┘
+realmd
+sssd
+sssd-tools
+adcli
+samba-common-bin
+samba-common
+cifs-utils
+nfs-common
+krb5-user
+packagekit
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ AUTOMATION AND SCHEDULING                                                   │
+# └─────────────────────────────────────────────────────────────────────────────┘
+cron
+anacron
+at
+systemd
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ REPORTING AND DOCUMENTATION                                                 │
+# └─────────────────────────────────────────────────────────────────────────────┘
+pandoc
+texlive-latex-base
+texlive-fonts-recommended
+graphviz
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ LOG ANALYSIS                                                                │
+# └─────────────────────────────────────────────────────────────────────────────┘
+logrotate
+rsyslog
+multitail
+lnav
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ PERFORMANCE TOOLS                                                           │
+# └─────────────────────────────────────────────────────────────────────────────┘
+stress
+stress-ng
+sysbench
+fio
+hdparm
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ MAIL UTILITIES (for notifications)                                         │
+# └─────────────────────────────────────────────────────────────────────────────┘
+mailutils
+postfix
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ MISCELLANEOUS UTILITIES                                                     │
+# └─────────────────────────────────────────────────────────────────────────────┘
+psmisc
+jq
+bc
+dialog
+whiptail
+locales
+tzdata
+man-db
+vim
+nano
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ PYTHON TOOLS (for advanced features)                                       │
+# └─────────────────────────────────────────────────────────────────────────────┘
+python3
+python3-pip
+python3-setuptools
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │ OPTIONAL PACKAGES (recommended but not required)                           │
+# └─────────────────────────────────────────────────────────────────────────────┘
+# Uncomment these if needed:
+ethtool
+bridge-utils
+vlan
+dmidecode
+pciutils
+usbutils
+acpi
+lshw
+inxi
+tree
+ncdu
+tmux
+screen
