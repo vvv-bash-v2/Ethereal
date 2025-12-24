@@ -185,3 +185,8 @@ local/
 *.iso
 *.img
 *.vmdk
+
+# Design files (not for repository)
+Portada.png
+Portada.psd
+
